@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-01)
+## Unreleased (2026-12-03)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`2fad3a7`](https://github.com/stdlib-js/stdlib/commit/2fad3a7122410057e4509b75713befec88382834) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/stdev` [(#17067)](https://github.com/stdlib-js/stdlib/pull/17067) _(by Razeen Shaheed)_
 -   [`7d941af`](https://github.com/stdlib-js/stdlib/commit/7d941afae450940b4b109646e8ead0ba96129acc) - **test:** migrate `stats/base/dists/discrete-uniform/stdev` to ULP-based assertions [(#14337)](https://github.com/stdlib-js/stdlib/pull/14337) _(by Philipp Burckhardt)_
 -   [`fd2d15a`](https://github.com/stdlib-js/stdlib/commit/fd2d15ac502fd4ecbb5e5a92b88f223a035c6917) - **chore:** update keywords [(#13496)](https://github.com/stdlib-js/stdlib/pull/13496) _(by Philipp Burckhardt)_
 -   [`e1dbf10`](https://github.com/stdlib-js/stdlib/commit/e1dbf101e15b1caf71e3dc24884869a23bd5b47e) - **docs:** fix notes concerning edge case behavior [(#12711)](https://github.com/stdlib-js/stdlib/pull/12711) _(by Philipp Burckhardt)_
@@ -30,10 +31,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Vishal Gaikwad
 
 </section>
